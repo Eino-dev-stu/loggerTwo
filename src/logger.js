@@ -1,3 +1,4 @@
+// logger for the application, using winston for structured logging
 const { createLogger, transports, format } = require("winston")
 
 const logger = createLogger({
