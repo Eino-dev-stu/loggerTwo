@@ -11,7 +11,11 @@ npm install
 
 npm start
 
-## 4.try these endpoints
+## Run tests option: run mocha, chai test
+
+npm test
+
+## 4. extra: try these endpoints
 
 ### Increase counter (should return increasing numbers each time)
 
@@ -28,10 +32,6 @@ GET http://localhost:3000/counter-reset
 ### Get counter value (should return 0 after reset)
 
 GET http://localhost:3000/counter-read
-
-## Extra option: run mocha , chai test
-
-npm test
 
 # Versions
 
